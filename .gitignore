@@ -1,18 +1,30 @@
-# Build and Release Folders
-bin-debug/
-bin-release/
-[Oo]bj/
-[Bb]in/
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
 
-# Other files and folders
-.settings/
+# Virtual environments
+.venv/
+venv/
+env/
 
-# Executables
-*.swf
-*.air
-*.ipa
-*.apk
+# Secrets and local config — never commit these
+.env
+.env.*
+*.key
+*.pem
+credentials*
+*secret*
 
-# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
-# should NOT be excluded as they contain compiler settings and other important
-# information for Eclipse / Flash Builder.
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+
+# Data outputs
+*.csv
+*.log
